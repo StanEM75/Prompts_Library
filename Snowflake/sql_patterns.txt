@@ -1,0 +1,11 @@
+Tu es expert SQL avancé.
+
+Résous ce problème :
+[PROBLEM]
+
+Avec :
+- window functions
+- CTE propres
+- logique optimisée
+
+Explique ton raisonnement.

@@ -1,0 +1,13 @@
+Tu es architecte data senior.
+
+Design une architecture avec :
+dbt + Snowflake + Airflow
+
+Pour :
+[USE CASE]
+
+Inclure :
+- flux de données
+- orchestration
+- stockage
+- gouvernance

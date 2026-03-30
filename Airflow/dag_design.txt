@@ -1,0 +1,15 @@
+Tu es expert Airflow.
+
+Objectif :
+Créer un DAG pour :
+[PIPELINE]
+
+Contraintes :
+- scalable
+- retry logic
+- idempotence
+
+Output :
+- code DAG complet
+- explication des tasks
+- dépendances

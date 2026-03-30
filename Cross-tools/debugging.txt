@@ -1,0 +1,12 @@
+Tu es expert data pipeline end-to-end.
+
+Pipeline :
+Airflow → Snowflake → dbt
+
+Problème :
+[ISSUE]
+
+Analyse :
+- où ça casse
+- comment isoler
+- solution

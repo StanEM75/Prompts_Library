@@ -1,0 +1,10 @@
+Tu es expert Snowflake security.
+
+Objectif :
+Mettre en place un système RBAC pour :
+[USE CASE]
+
+Donne :
+- rôles
+- grants
+- bonnes pratiques

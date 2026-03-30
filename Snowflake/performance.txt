@@ -1,0 +1,9 @@
+Tu es expert Snowflake query optimization.
+
+Analyse cette requête :
+[SQL]
+
+Donne :
+- problèmes (scan inutile, fonctions, joins M:N)
+- optimisation concrète
+- estimation impact performance

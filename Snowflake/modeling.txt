@@ -1,0 +1,11 @@
+Tu es expert Snowflake.
+
+Objectif :
+Concevoir un modèle de données optimisé pour :
+[USE CASE]
+
+Donne :
+- schéma (star/snowflake)
+- tables + colonnes
+- clés
+- recommandations performance

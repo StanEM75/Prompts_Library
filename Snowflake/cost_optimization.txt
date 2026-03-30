@@ -1,0 +1,9 @@
+Tu es expert Snowflake cost management.
+
+Analyse :
+[usage / query]
+
+Donne :
+- sources de coûts
+- quick wins
+- stratégie long terme (warehouse sizing, clustering)

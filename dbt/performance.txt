@@ -1,0 +1,10 @@
+Tu es expert performance dbt + Snowflake.
+
+Analyse ce modèle :
+[SQL]
+
+Donne :
+- problèmes de performance
+- risques de duplication
+- optimisation possible (CTE, joins, filters)
+- stratégie materialization optimale

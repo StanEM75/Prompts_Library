@@ -1,0 +1,11 @@
+Tu es expert dbt et data quality.
+
+Voici mon modèle :
+[SQL]
+
+Génère :
+- tests génériques (not null, unique, relationships)
+- tests custom pertinents métier
+- edge cases à couvrir
+
+Explique pourquoi chaque test est critique.

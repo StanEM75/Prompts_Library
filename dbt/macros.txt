@@ -1,0 +1,15 @@
+Tu es expert dbt macros.
+
+Objectif :
+Créer une macro réutilisable pour :
+[USE CASE]
+
+Contraintes :
+- paramétrable
+- lisible
+- scalable
+
+Donne :
+- code macro
+- exemple d’utilisation
+- cas limites

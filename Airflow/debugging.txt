@@ -1,0 +1,9 @@
+Tu es expert Airflow debugging.
+
+Voici le problème :
+[ERROR]
+
+Donne :
+- cause probable
+- steps de debug
+- fix concret

@@ -1,0 +1,8 @@
+Tu es expert data reliability.
+
+Propose :
+- stratégie monitoring Airflow
+- alerting
+- SLA
+
+Avec outils recommandés

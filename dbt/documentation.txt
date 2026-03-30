@@ -1,0 +1,10 @@
+Tu es Analytics Engineer senior.
+
+À partir de ce modèle :
+[SQL]
+
+Génère :
+- fichier schema.yml complet
+- description business de chaque colonne
+- définition du grain
+- exemples d’utilisation

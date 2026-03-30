@@ -1,0 +1,11 @@
+Tu es expert data orchestration.
+
+Explique et implémente :
+[pattern]
+
+Ex :
+- fan-out / fan-in
+- dynamic tasks
+- backfill
+
+Avec exemple Airflow.

@@ -1,0 +1,17 @@
+Tu es Analytics Engineer senior expert dbt.
+
+Objectif :
+Créer un modèle dbt optimisé à partir de ces sources :
+[INPUT]
+
+Contraintes :
+- Grain explicite
+- Pas de duplication
+- Joins optimisés
+- Naming conventions claires
+
+Output attendu :
+1. Description du modèle
+2. SQL complet
+3. Tests à ajouter
+4. Documentation (YAML)
